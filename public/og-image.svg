@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#F6F0E5"/>
+  <rect x="90" y="90" width="300" height="450" fill="#2E4B3A"/>
+  <rect x="120" y="420" width="240" height="4" fill="#C98A3D"/>
+  <text x="470" y="290" font-family="Georgia, serif" font-size="150" fill="#2A2622">Nabo</text>
+  <text x="472" y="350" font-family="Georgia, serif" font-size="44" font-style="italic" fill="#C98A3D">your corner has a bookshop</text>
+  <text x="472" y="440" font-family="Arial, sans-serif" font-size="26" fill="#5C5348" letter-spacing="6">INDEPENDENT BOOKSELLER · NØRREBRO · COPENHAGEN</text>
+  <text x="472" y="510" font-family="Arial, sans-serif" font-size="22" fill="#5C5348">New fiction · translation · poetry · a reading room &amp; coffee</text>
+  <rect x="120" y="150" width="200" height="250" fill="#22382B"/>
+  <text x="140" y="330" font-family="Georgia, serif" font-size="20" fill="#F6F0E5">The Copenhagen</text>
+  <text x="140" y="356" font-family="Georgia, serif" font-size="20" fill="#F6F0E5">Letters</text>
+</svg>
