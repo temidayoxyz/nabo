@@ -99,7 +99,7 @@ export function renderFooter() {
           <div class="footer-col">
             <h4>Hours</h4>
             <ul>
-              <li><span style="color:var(--ink-soft)">Mon–Fri 10–19 · Sat 10–17 · Sun 11–16</span></li>
+              <li><span style="color:var(--ink-soft)">Mon–Fri 10–19, Sat 10–17, Sun 11–16</span></li>
               <li><span style="color:var(--ink-soft)">Reading room open while the shop is</span></li>
             </ul>
           </div>
