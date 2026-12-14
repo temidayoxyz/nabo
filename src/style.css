@@ -1,7 +1,7 @@
 /* ═══════════════════════════════════════════════════════════
    NABO — Independent Bookseller, Copenhagen
    The shop on your corner · book cloth, paper, lamplight
-   EB Garamond (literary serif) + Schibsted Grotesk (grotesque)
+   EB Garamond (literary serif) + Source Sans 3 (grotesque)
    ═══════════════════════════════════════════════════════════ */
 
 :root {
@@ -14,7 +14,7 @@
   --amber: #C98A3D;
   --line: rgba(42, 38, 34, 0.14);
   --font-display: 'EB Garamond', Georgia, serif;
-  --font-body: 'Schibsted Grotesk', 'Segoe UI', sans-serif;
+  --font-body: 'Source Sans 3', 'Segoe UI', sans-serif;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -36,7 +36,7 @@ a { color: inherit; }
 
 h1, h2, h3 { font-family: var(--font-display); font-weight: 500; line-height: 1.1; }
 
-h1 em, h2 em { font-style: italic; color: var(--amber); }
+h1 em, h2 em { font-style: italic; font-family: var(--font-display); }
 
 ::selection { background: var(--moss); color: var(--paper); }
 
@@ -103,10 +103,9 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .brand-name sup {
   font-family: var(--font-body);
-  font-size: 0.58rem;
+  font-size: 0.75rem;
   color: var(--amber);
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   margin-left: 0.4rem;
 }
 
@@ -122,7 +121,6 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
   text-decoration: none;
   font-size: 0.82rem;
   letter-spacing: 0.12em;
-  text-transform: uppercase;
   color: var(--ink-soft);
   padding: 0.3rem 0;
   position: relative;
@@ -208,7 +206,6 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
   font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   padding: 0.95rem 2rem;
   border: 1px solid transparent;
   cursor: pointer;
@@ -258,7 +255,7 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(42, 38, 34, 0.9) 0%, rgba(42, 38, 34, 0.3) 55%, rgba(42, 38, 34, 0.45) 100%);
+  background: rgba(42,38,34,0.78);
 }
 
 .hero-content {
@@ -270,9 +267,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 }
 
 .kicker {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 1.1rem;
   font-weight: 600;
@@ -310,9 +306,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 }
 
 .note-label {
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--amber);
   font-weight: 600;
 }
@@ -343,7 +338,6 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
   gap: 1.6rem;
   padding: 1.2rem 2rem;
   white-space: nowrap;
-  animation: scrollstrip 34s linear infinite;
   font-family: var(--font-display);
   font-size: 1.1rem;
 }
@@ -400,9 +394,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .book-cover:hover { transform: rotate(0deg) translateY(-4px); }
 
 .cover-author {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.24em;
-  text-transform: uppercase;
   color: #C9D6CB;
 }
 
@@ -413,7 +406,7 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 }
 
 .cover-pub {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   color: #C9D6CB;
   letter-spacing: 0.08em;
 }
@@ -546,9 +539,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .ev-main p { color: var(--ink-soft); font-size: 0.92rem; max-width: 56ch; }
 
 .ev-tag {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.18em;
-  text-transform: uppercase;
   border: 1px solid var(--line);
   padding: 0.45rem 0.8rem;
   color: var(--moss);
@@ -601,7 +593,7 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 }
 
 .newsletter input::placeholder { color: rgba(246, 240, 229, 0.6); }
-.newsletter input:focus { outline: none; border-color: var(--amber); }
+.newsletter input:focus { outline: 2px solid var(--accent, currentColor); outline-offset: 2px; border-color: var(--amber); }
 
 .newsletter .btn { background: var(--paper); color: var(--moss); }
 .newsletter .btn:hover { background: var(--paper-dim); }
@@ -619,8 +611,7 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .page-hero {
   padding: 11rem 2rem 5.5rem;
-  border-bottom: 1px solid var(--line);
-  background: linear-gradient(180deg, var(--paper-dim), var(--paper));
+  background: var(--paper-dim);
 }
 
 .page-hero h1 {
@@ -630,8 +621,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .page-hero .lede { color: var(--ink-soft); max-width: 52ch; }
 
-.page-hero-events { background: linear-gradient(180deg, #E8DCC3, var(--paper)); }
-.page-hero-contact { background: linear-gradient(180deg, #DCE4DA, var(--paper)); }
+.page-hero-events { background: rgba(232,220,195,0.78); }
+.page-hero-contact { background: rgba(220,228,218,0.78); }
 
 /* ── Catalogue (books page) ── */
 
@@ -681,9 +672,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .mini-book:hover::before { opacity: 1; }
 
 .mb-author {
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--amber);
   font-weight: 600;
 }
@@ -721,9 +711,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .pick figcaption { padding: 1.6rem 1.6rem 2rem; }
 
 .pick-who {
-  font-size: 0.66rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--amber);
   font-weight: 600;
 }
@@ -759,9 +748,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 }
 
 .cal-day {
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--amber);
   font-weight: 600;
 }
@@ -774,9 +762,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 }
 
 .cal-month {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   letter-spacing: 0.18em;
-  text-transform: uppercase;
   color: var(--ink-soft);
 }
 
@@ -785,9 +772,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .cal-main p { color: var(--ink-soft); font-size: 0.92rem; max-width: 60ch; margin-bottom: 0.8rem; }
 
 .cal-meta {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--moss);
   font-weight: 600;
 }
@@ -848,9 +834,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .field { display: grid; gap: 0.4rem; }
 
 .field label {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.2em;
-  text-transform: uppercase;
   color: var(--moss);
   font-weight: 600;
 }
@@ -870,7 +855,7 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
-  outline: none;
+  outline: 2px solid var(--accent, currentColor); outline-offset: 2px;
   border-color: var(--amber);
 }
 
@@ -903,8 +888,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 
 .reveal {
   opacity: 0;
-  transform: translateY(26px);
-  transition: opacity 0.7s ease, transform 0.7s ease;
+  transform: translateY(12px);
+  transition: opacity 300ms ease, transform 300ms ease;
 }
 
 .reveal.visible { opacity: 1; transform: none; }
@@ -939,9 +924,8 @@ h1 em, h2 em { font-style: italic; color: var(--amber); }
 .footer-cols { display: flex; gap: 4rem; flex-wrap: wrap; }
 
 .footer-col h4 {
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   letter-spacing: 0.22em;
-  text-transform: uppercase;
   color: var(--amber);
   margin-bottom: 1rem;
   font-weight: 600;
